@@ -1,0 +1,5 @@
+lake/
+data/
+captures/
+__pycache__/
+spark-warehouse/
